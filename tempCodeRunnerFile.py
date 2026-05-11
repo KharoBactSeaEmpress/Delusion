@@ -1,0 +1,1 @@
+draw_divider(screen, 250)
